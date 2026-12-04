@@ -58,38 +58,38 @@ To Design the various parts of a mechanical component and assemble it using a bo
 15. Click **Create Sketch** and choose the front plane. Draw a center-to-center slot of diameter 10 mm with the distance between centres set to 22 mm, and draw concentric circles of Ø3 mm at both end centres.
 
 16. From the right end centre of the slot, draw a construction line parallel to the Y-axis. It meets the upper side of the slot at a point; from that point, draw a 1.95 mm line towards the left. From this new point, draw a line in the North-East direction and, with Sketch Dimension, set the angle between this line and the upper side of the slot to 157.65°. Extend the outline into a polygon of 6 sides, closed by the slot itself. Then extrude the closing slot side to make a clamp. Click **Finish Sketch**, choose **Create → Extrude**, extrude the profile by 3 mm and set the operation to **New Component**.
-
-<img width="788" height="501" alt="Clamp sketch" src="https://github.com/user-attachments/assets/63558246-ba7d-429d-bd18-8325b6266c2" />
-
-<img width="852" height="516" alt="Clamp component" src="https://github.com/user-attachments/assets/29302f15-7389-4113-8907-37a1b757a64" />
-
+<img width="788" height="501" alt="Screenshot 2026-12-04 193717" src="https://github.com/user-attachments/assets/dabb6063-dba8-4806-a7af-a00b0e1c5535" />
+<img width="852" height="516" alt="Screenshot 2026-12-04 193725" src="https://github.com/user-attachments/assets/bbb76068-8561-4977-9fd7-c0a44e9d7215" />
 17. Select every component except the base component from the Browser tree and copy it with **Ctrl+C**, then paste with **Ctrl+V**. Arrows appear around the pasted part; use them to drag the copy into place and press Enter to confirm its position on the grid.
+<img width="782" height="497" alt="Screenshot 2026-12-04 193734" src="https://github.com/user-attachments/assets/224ceef3-7b73-41df-ad02-082ed27f20a1" />
 
-<img width="782" height="497" alt="Copied components" src="https://github.com/user-attachments/assets/9e1c8590-e460-4c25-935c-43eb7e4a3a" />
+<img width="590" height="527" alt="Screenshot 2026-12-04 193742" src="https://github.com/user-attachments/assets/b737fda5-e1b1-4f96-830b-1e1ed80cdef5" />
 
-<img width="590" height="527" alt="Component arrangement" src="https://github.com/user-attachments/assets/91bf5f55-b58e-4586-b071-0c6e0f87d1" />
+<img width="781" height="535" alt="Screenshot 2026-12-04 193751" src="https://github.com/user-attachments/assets/1f6dff2d-9794-4c27-af24-b2f94e39ddfb" />
 
-<img width="781" height="535" alt="Assembly arrangement" src="https://github.com/user-attachments/assets/12b16b4d-ddee-4515-a9ad-b277f91aab3" />
 
 18. Go to **Solid → Assemble → Joint**. First select the bottom face of the centre hole of a spur gear, then the hole in the middle region of the base profile, and set the motion type to **Revolute**. Do the same for the other spur gear at the adjacent hole.
+<img width="768" height="526" alt="Screenshot 2026-12-04 193801" src="https://github.com/user-attachments/assets/bf75f47d-125f-4a90-94cb-fd0a1a0eb4d0" />
 
-<img width="768" height="526" alt="Spur gear joint" src="https://github.com/user-attachments/assets/e990e98-e603-4d66-8e9a-7f77929d82f" />
 
 19. Open **Solid → Assemble → Joint** again. First select the bottom face of the centre hole of the spanner-like component, then the hole between the spur gears, and set the motion type to **Revolute**. Repeat this for its twin at the adjacent hole.
 
-<img width="752" height="538" alt="Spanner joint" src="https://github.com/user-attachments/assets/4ce65d35-cc1a-416e-9ef1-7442881d62f" />
+<img width="752" height="538" alt="Screenshot 2026-12-04 193811" src="https://github.com/user-attachments/assets/c234b79e-4c06-4578-9f26-d2578c8a05be" />
+
 
 20. With the Joint tool, first select the bottom face of the centre hole of the clamp near the handle and then the hole of the spanner-like profile. Next, using the Joint tool again, click the other end hole of the clamp and then the handle hole of the spur gear. The motion type must be **Revolute** here too.
 
 21. Repeat the same procedure for the other clamp and click OK. Then align the gripper handles in a straight line and select **Position → Capture Position**.
 
-<img width="773" height="463" alt="Clamp assembly" src="https://github.com/user-attachments/assets/c85a950e-3cb5-4951-a006-fa5664f9598" />
+<img width="773" height="463" alt="Screenshot 2026-12-04 193825" src="https://github.com/user-attachments/assets/d6ea1f41-4c6f-43f9-86e3-1a0a417cd3e9" />
 
-<img width="788" height="537" alt="Completed clamp assembly" src="https://github.com/user-attachments/assets/df45d442-1fc5-4fd4-97e5-b02deeb6b5a4" />
+<img width="788" height="537" alt="Screenshot 2026-12-04 193835" src="https://github.com/user-attachments/assets/76ec8c06-4311-4c7f-85bc-991c8bc5b344" />
+
 
 22. Select **Assemble → Motion Link**, click both centres of the spur gears and, in the dialog box, choose the **Reverse** option.
 
-<img width="793" height="427" alt="Motion link" src="https://github.com/user-attachments/assets/cb725b87-5e7a-4a94-a6b8-0a7acfebc434" />
+
+<img width="793" height="427" alt="Screenshot 2026-12-04 193843" src="https://github.com/user-attachments/assets/6729271b-dd5e-4ccc-865d-ed35fc3360d0" />
 
 23. Right-click the same centre and choose **Edit Motion Limits**. Set the maximum and minimum rotation angles to 0° and -40°.
 
@@ -104,16 +104,15 @@ To Design the various parts of a mechanical component and assemble it using a bo
 28. Use the **Dimension** tool to add the required dimensions and annotations.
 
 29. Save the completed engineering drawing.
+<img width="291" height="517" alt="Screenshot 2026-12-04 193856" src="https://github.com/user-attachments/assets/9451a529-2010-4921-aab2-ddecf0b12c5d" />
 
-<img width="291" height="517" alt="Engineering drawing" src="https://github.com/user-attachments/assets/42ee857f-6733-4107-aba9-ccdf89566683" />
+<img width="432" height="320" alt="Screenshot 2026-12-04 193902" src="https://github.com/user-attachments/assets/37dfd345-b06f-4bd8-b88f-fbdd4ca78490" />
 
-<img width="432" height="320" alt="Final drawing" src="https://github.com/user-attachments/assets/f215481f-2f13-450f-9f92-158e7d696e" />
 
 ## OUTPUT:
+<img width="795" height="492" alt="Screenshot 2026-12-04 193916" src="https://github.com/user-attachments/assets/5e6a9fda-fd77-4906-a6ed-78ed4142bbd6" />
 
-<img width="795" height="492" alt="Output view 1" src="https://github.com/user-attachments/assets/db5998db-6872-4abe-9916-68c96fc8" />
-
-<img width="775" height="497" alt="Output view 2" src="https://github.com/user-attachments/assets/2d65b9bc-44e3-4418-86d4-9317b626c5f6" />
+<img width="775" height="497" alt="Screenshot 2026-12-04 193925" src="https://github.com/user-attachments/assets/88d15f05-b85a-4561-81a7-5b93a7a337af" />
 
 ## RESULT:
 
