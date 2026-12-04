@@ -51,6 +51,7 @@ To Design the various parts of a mechanical component and assemble it using a bo
 <img width="255" height="580" alt="Screenshot 2026-12-04 193642" src="https://github.com/user-attachments/assets/9559c1f0-5779-495c-bd43-9e315b1c5188" />
 <img width="548" height="525" alt="Screenshot 2026-12-04 193630" src="https://github.com/user-attachments/assets/a749757f-1114-4b4d-9306-2fdaa586919a" />
 <img width="383" height="291" alt="Screenshot 2026-12-04 193652" src="https://github.com/user-attachments/assets/8568337a-af15-4cb3-a130-d04f43b61bf5" />
+
 14. Click **Create Sketch** and choose the front plane. Draw a center-to-center slot of diameter 3 mm with the distance between centres set to 31 mm. At both end centres draw concentric circles of Ø7 mm. Use **Modify → Trim** to remove the unwanted parts and form the rotating part. Click **Finish Sketch**, then choose **Create → Extrude**, extrude the profile by 3 mm and set the operation to **New Component**.
 
 <img width="823" height="480" alt="Rotating component" src="https://github.com/user-attachments/assets/db8cd8e5-66da-4432-9a09-0f9f5e521f64" />
@@ -60,6 +61,7 @@ To Design the various parts of a mechanical component and assemble it using a bo
 16. From the right end centre of the slot, draw a construction line parallel to the Y-axis. It meets the upper side of the slot at a point; from that point, draw a 1.95 mm line towards the left. From this new point, draw a line in the North-East direction and, with Sketch Dimension, set the angle between this line and the upper side of the slot to 157.65°. Extend the outline into a polygon of 6 sides, closed by the slot itself. Then extrude the closing slot side to make a clamp. Click **Finish Sketch**, choose **Create → Extrude**, extrude the profile by 3 mm and set the operation to **New Component**.
 <img width="788" height="501" alt="Screenshot 2026-12-04 193717" src="https://github.com/user-attachments/assets/dabb6063-dba8-4806-a7af-a00b0e1c5535" />
 <img width="852" height="516" alt="Screenshot 2026-12-04 193725" src="https://github.com/user-attachments/assets/bbb76068-8561-4977-9fd7-c0a44e9d7215" />
+
 17. Select every component except the base component from the Browser tree and copy it with **Ctrl+C**, then paste with **Ctrl+V**. Arrows appear around the pasted part; use them to drag the copy into place and press Enter to confirm its position on the grid.
 <img width="782" height="497" alt="Screenshot 2026-12-04 193734" src="https://github.com/user-attachments/assets/224ceef3-7b73-41df-ad02-082ed27f20a1" />
 
