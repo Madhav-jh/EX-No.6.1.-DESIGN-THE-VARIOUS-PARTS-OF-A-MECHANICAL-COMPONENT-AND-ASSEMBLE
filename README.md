@@ -28,7 +28,8 @@ To Design the various parts of a mechanical component and assemble it using a bo
 
 7. Choose **Create → Mirror**, select the circle just drawn and use the vertical construction line as the mirror line. Then draw a Ø3 mm circle at the top left corner. Using **Create → Sketch Dimension**, set its vertical distance and its horizontal distance towards the right from the top left corner to 4 mm and 2.75 mm respectively.
 
-<img width="766" height="302" alt="Mirrored circles" src="https://github.com/user-attachments/assets/7a14383c-74af-4c2b-bf19-12e39842f327" />
+<img width="766" height="302" alt="Screenshot 2026-12-04 193546" src="https://github.com/user-attachments/assets/ae3ded8e-dd35-4104-8024-4eedc35fa6e9" />
+
 
 8. Select **Create → Mirror** again, pick the new circle and use the same mirror line as before.
 
