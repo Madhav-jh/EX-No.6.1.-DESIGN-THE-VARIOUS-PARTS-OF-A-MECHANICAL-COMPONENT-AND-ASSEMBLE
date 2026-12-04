@@ -48,13 +48,9 @@ To Design the various parts of a mechanical component and assemble it using a bo
 12. In the Spur Gear dialog box, set the module to 1.125, the root fillet radius to 0.1 mm, and both the gear thickness and the hole diameter to 3 mm. Click OK.
 
 13. Select the spur gear and click **Create Sketch**. Choose **Create → Slot → Center to Center Slot** and draw a slot with one centre at the centre of the spur gear, with the separation between centres set to 31 mm and the diameter to 8 mm. Draw a 3 mm circle at each of the two slot centres. Click **Finish Sketch**, select the slot profile leaving out the inner circles, extrude it by 3 mm and set the operation to **Join**. Click OK to complete the spur component.
-
-<img width="548" height="525" alt="Spur gear sketch" src="https://github.com/user-attachments/assets/129e31e7-4f3e-467b-a7e7-382439bd7745" />
-
-<img width="255" height="580" alt="Spur gear component" src="https://github.com/user-attachments/assets/c8181e04-88e0-46f9-9a83-4b81d0c0f1d" />
-
-<img width="383" height="291" alt="Completed spur gear" src="https://github.com/user-attachments/assets/84dbe8b4-24ae-4939-a5e9-d1779106bfb" />
-
+<img width="255" height="580" alt="Screenshot 2026-12-04 193642" src="https://github.com/user-attachments/assets/9559c1f0-5779-495c-bd43-9e315b1c5188" />
+<img width="548" height="525" alt="Screenshot 2026-12-04 193630" src="https://github.com/user-attachments/assets/a749757f-1114-4b4d-9306-2fdaa586919a" />
+<img width="383" height="291" alt="Screenshot 2026-12-04 193652" src="https://github.com/user-attachments/assets/8568337a-af15-4cb3-a130-d04f43b61bf5" />
 14. Click **Create Sketch** and choose the front plane. Draw a center-to-center slot of diameter 3 mm with the distance between centres set to 31 mm. At both end centres draw concentric circles of Ø7 mm. Use **Modify → Trim** to remove the unwanted parts and form the rotating part. Click **Finish Sketch**, then choose **Create → Extrude**, extrude the profile by 3 mm and set the operation to **New Component**.
 
 <img width="823" height="480" alt="Rotating component" src="https://github.com/user-attachments/assets/db8cd8e5-66da-4432-9a09-0f9f5e521f64" />
